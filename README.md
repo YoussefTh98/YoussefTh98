@@ -6,6 +6,58 @@
   </picture>
 </p>
 
+### 🕶️ Tu es entré dans mon système. Choisis une pilule.
+
+<details>
+<summary>🔴 <b>Pilule rouge</b> : voir derrière le code</summary>
+<br>
+
+> Connexion établie... Trois portes apparaissent.
+
+<blockquote>
+<details>
+<summary>🚪 Porte 1 : le laboratoire</summary>
+
+```text
+[ LABO ]  Java . Python . PHP . TypeScript . Angular
+```
+</details>
+<details>
+<summary>🚪 Porte 2 : la salle des bugs</summary>
+
+```text
+    \_/
+  --(o.o)--   Un bug sauvage apparaît !
+    / \
+```
+<blockquote>
+<details>
+<summary>⚔️ L'attaquer avec System.out.println()</summary>
+
+💥 **Bug vaincu.** La méthode ancestrale fonctionne toujours.
+</details>
+<details>
+<summary>🙈 L'ignorer</summary>
+
+💀 **Il s'est multiplié.** Il y en a maintenant 47. Referme et recommence.
+</details>
+</blockquote>
+</details>
+<details>
+<summary>🚪 Porte 3 : ne pas ouvrir</summary>
+
+☕ Tu as trouvé la réserve secrète de café. Personne ne doit savoir.
+</details>
+</blockquote>
+</details>
+
+<details>
+<summary>🔵 <b>Pilule bleue</b> : retourner à la vie normale</summary>
+<br>
+
+😴 Tu te réveilles dans ton lit. Le code compile du premier coup... c'est forcément un rêve.
+</details>
+
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=YoussefTh98&theme=dark&mode=weekly" alt="Série de contributions">
 </p>
