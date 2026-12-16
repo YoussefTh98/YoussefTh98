@@ -1,11 +1,11 @@
 
+
 <div align="center">
 
-<h1>
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=45&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&height=100&lines=HI%2C+I'M+YOUSSEF+%E2%9A%A1" />
-</h1>
+<img src="https://readme-typing-svg.demolab.com?font=Audiowide&weight=900&size=48&duration=3000&pause=1000&color=B026FF&center=true&vCenter=true&width=650&height=100&lines=HI%2C+I'M+YOUSSEF+%E2%9A%A1" />
 
 </div>
+
 
 
 <p align="center">
