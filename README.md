@@ -73,7 +73,7 @@
 
 <div align="center">
 
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=transparent&background=0D0B14&ring=BC13FE&fire=00F5FF&currStreakLabel=BC13FE&sideLabels=00F5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888&hide_border=true" />
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=YoussefTh98&theme=transparent&background=0D0B14&ring=BC13FE&fire=00F5FF&currStreakLabel=BC13FE&sideLabels=00F5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888&hide_border=true" />
 
 </div>
 
@@ -81,7 +81,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0D0B14&color=00F5FF&line=BC13FE&point=FFFFFF&area=true&area_color=7B2FFF&hide_border=true&radius=12" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YoussefTh98&bg_color=0D0B14&color=00F5FF&line=BC13FE&point=FFFFFF&area=true&area_color=7B2FFF&hide_border=true&radius=12" />
 
 </div>
 
