@@ -78,11 +78,13 @@
 </div>
 
 
+
 ## 🌌 CONTRIBUTION GRAPH
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YoussefTh98&bg_color=0D0B14&color=00F5FF&line=BC13FE&point=00F5FF&area=true&hide_border=true&radius=12" width="100%" />
+<img src="https://raw.githubusercontent.com/YoussefTh98/YoussefTh98/output/snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
 
 </div>
+
 
