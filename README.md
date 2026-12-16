@@ -77,11 +77,12 @@
 
 </div>
 
+
 ## 🌌 CONTRIBUTION GRAPH
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YoussefTh98&bg_color=0D0B14&color=00F5FF&line=BC13FE&point=FFFFFF&area=true&area_color=7B2FFF&hide_border=true&radius=12" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YoussefTh98&bg_color=0D0B14&color=00F5FF&line=BC13FE&point=00F5FF&area=true&hide_border=true&radius=12" width="100%" />
 
 </div>
 
