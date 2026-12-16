@@ -79,12 +79,11 @@
 
 
 
-## 🌌 CONTRIBUTION GRAPH
+## 🌌🐍 CONTRIBUTION SNAKE GRAPH
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YoussefTh98/YoussefTh98/output/snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/YoussefTh98/YoussefTh98/output/snake-dark.svg" width="100%" alt="Contribution Snake"/>
 
 </div>
-
 
