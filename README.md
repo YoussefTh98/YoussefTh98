@@ -68,14 +68,20 @@
 😴 Tu te réveilles dans ton lit. Le code compile du premier coup... c'est forcément un rêve.
 </details>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=YoussefTh98&theme=dark&mode=weekly" alt="Série de contributions">
-</p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YoussefTh98/YoussefTh98/output/snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YoussefTh98/YoussefTh98/output/snake.svg">
-    <img src="https://raw.githubusercontent.com/YoussefTh98/YoussefTh98/output/snake.svg" alt="Serpent des contributions" width="100%">
-  </picture>
-</p>
+## ⚡ GITHUB STREAK
+
+<div align="center">
+
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=transparent&background=0D0B14&ring=BC13FE&fire=00F5FF&currStreakLabel=BC13FE&sideLabels=00F5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888&hide_border=true" />
+
+</div>
+
+## 🌌 CONTRIBUTION GRAPH
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0D0B14&color=00F5FF&line=BC13FE&point=FFFFFF&area=true&area_color=7B2FFF&hide_border=true&radius=12" />
+
+</div>
+
