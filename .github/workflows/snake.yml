@@ -12,7 +12,9 @@ jobs:
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: YoussefTh98
-          outputs: dist/snake.svg
+          outputs: |
+            dist/snake.svg
+            dist/snake-dark.svg?color_snake=#f9f002&color_dots=#161b22,#3b0a57,#7b1fa2,#ff2a6d,#05d9e8
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
