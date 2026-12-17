@@ -1,8 +1,7 @@
 
 <div align="center">
-  <img src="hello.svg" width="100%" alt="HI, I'M YOUSSEF"/>
+  <img src="./hello.svg" alt="Hi, I'm Youssef" />
 </div>
-
 
 
 <p align="center">
