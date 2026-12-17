@@ -1,9 +1,6 @@
 
-
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Audiowide&weight=900&size=48&duration=3000&pause=1000&color=B026FF&center=true&vCenter=true&width=650&height=100&lines=HI%2C+I'M+YOUSSEF+%E2%9A%A1" />
-
+  <img src="hello.svg" width="100%" alt="HI, I'M YOUSSEF"/>
 </div>
 
 
