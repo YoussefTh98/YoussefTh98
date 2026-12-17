@@ -17,9 +17,9 @@
       </feMerge>
     </filter>
     <clipPath id="reveal">
-      <rect x="150" y="50" height="90" width="0">
+      <rect x="215" y="50" height="90" width="0">
         <animate attributeName="width"
-                 values="0;560;560;0"
+                 values="0;470;470;0"
                  keyTimes="0;.4;.92;1"
                  dur="6s" repeatCount="indefinite"/>
       </rect>
@@ -29,26 +29,26 @@
   <rect width="900" height="220" rx="18" fill="#0D0B14"/>
   <path d="M0 40 H900 M0 180 H900" stroke="#8A2BE2" opacity=".3"/>
 
-  <!-- Titre unique -->
+  <!-- Titre centré -->
   <g clip-path="url(#reveal)">
-    <text x="150" y="115"
+    <text x="450" y="115" text-anchor="middle"
           font-family="monospace" font-size="54" font-weight="bold"
           fill="url(#neon)" filter="url(#glow)">HI, I'M YOUSSEF</text>
   </g>
 
-  <!-- Eclair -->
-  <g transform="translate(705,52)" filter="url(#glow)">
+  <!-- Diamant : bord droit x=165, texte commence ~x=215 -->
+  <g transform="translate(105,66)" filter="url(#glow)">
+    <polygon points="30,0 60,22 30,60 0,22" fill="#00F5FF" opacity=".9"/>
+    <polygon points="0,22 60,22 30,0" fill="#7DF9FF"/>
+    <polygon points="30,60 15,22 45,22" fill="#009FB0" opacity=".6"/>
+  </g>
+
+  <!-- Eclair : bord gauche x=735, texte finit ~x=685 -->
+  <g transform="translate(731,50)" filter="url(#glow)">
     <polygon points="30,0 4,50 24,50 14,92 46,36 26,36 40,0" fill="url(#bolt)">
       <animate attributeName="opacity" values="0;0;1;.5;1;1;0"
                keyTimes="0;.4;.45;.55;.65;.92;1" dur="6s" repeatCount="indefinite"/>
     </polygon>
-  </g>
-
-  <!-- Diamant -->
-  <g transform="translate(95,62)" filter="url(#glow)">
-    <polygon points="30,0 60,22 30,60 0,22" fill="#00F5FF" opacity=".9"/>
-    <polygon points="0,22 60,22 30,0" fill="#7DF9FF"/>
-    <polygon points="30,60 15,22 45,22" fill="#009FB0" opacity=".6"/>
   </g>
 
   <!-- Badge TOP 1 -->
