@@ -43,8 +43,8 @@
     <polygon points="30,60 15,22 45,22" fill="#009FB0" opacity=".6"/>
   </g>
 
-  <!-- Eclair : bord gauche x=735, texte finit ~x=685 -->
-  <g transform="translate(731,50)" filter="url(#glow)">
+   <!-- Eclair : même hauteur que le diamant (60px) -->
+  <g transform="translate(732,66) scale(.65)" filter="url(#glow)">
     <polygon points="30,0 4,50 24,50 14,92 46,36 26,36 40,0" fill="url(#bolt)">
       <animate attributeName="opacity" values="0;0;1;.5;1;1;0"
                keyTimes="0;.4;.45;.55;.65;.92;1" dur="6s" repeatCount="indefinite"/>
