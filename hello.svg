@@ -26,7 +26,7 @@
         text-anchor="middle"
         fill="url(#neon)"
         filter="url(#glow)">
-    <tspan>HI, I'M YOUSSEF</tspan>
+    HI, I'M YOUSSEF <tspan fill="#00F5FF">⟫</tspan>
     <animate attributeName="opacity"
              values="0;1;1;0"
              keyTimes="0;.7;.9;1"
