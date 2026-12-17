@@ -79,7 +79,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YoussefTh98/YoussefTh98/output/snake-dark.svg" width="100%" alt="Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/YoussefTh98/YoussefTh98/output/github-snake-dark.svg" width="100%" alt="Contribution Snake"/>
 
 </div>
 
