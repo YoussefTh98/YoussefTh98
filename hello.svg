@@ -1,67 +1,66 @@
-
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220">
   <defs>
-    <linearGradient id="neon">
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#8A2BE2"/>
       <stop offset="50%" stop-color="#BF00FF"/>
       <stop offset="100%" stop-color="#00F5FF"/>
     </linearGradient>
-    <filter id="glow">
+    <linearGradient id="bolt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF176"/>
+      <stop offset="100%" stop-color="#FFC400"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
       <feGaussianBlur stdDeviation="4" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
+    <clipPath id="reveal">
+      <rect x="150" y="50" height="90" width="0">
+        <animate attributeName="width"
+                 values="0;560;560;0"
+                 keyTimes="0;.4;.92;1"
+                 dur="6s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
   </defs>
 
   <rect width="900" height="220" rx="18" fill="#0D0B14"/>
-  <path d="M0 40 H900 M0 180 H900"
-        stroke="#8A2BE2" opacity=".3"/>
+  <path d="M0 40 H900 M0 180 H900" stroke="#8A2BE2" opacity=".3"/>
 
-  <text x="450" y="115"
-        font-family="monospace"
-        font-size="54"
-        font-weight="bold"
-        text-anchor="middle"
-        fill="url(#neon)"
-        filter="url(#glow)">
-    HI, I'M YOUSSEF <tspan fill="#00F5FF">⟫</tspan>
-    <animate attributeName="opacity"
-             values="0;1;1;0"
-             keyTimes="0;.7;.9;1"
-             dur="5s"
-             repeatCount="indefinite"/>
-  </text>
+  <!-- Titre unique -->
+  <g clip-path="url(#reveal)">
+    <text x="150" y="115"
+          font-family="monospace" font-size="54" font-weight="bold"
+          fill="url(#neon)" filter="url(#glow)">HI, I'M YOUSSEF</text>
+  </g>
 
-  <rect x="0" y="0" width="900" height="220"
-        fill="#0D0B14">
-    <animate attributeName="opacity"
-             values="1;1;0;0"
-             keyTimes="0;.15;.7;1"
-             dur="5s"
-             repeatCount="indefinite"/>
-  </rect>
+  <!-- Eclair -->
+  <g transform="translate(705,52)" filter="url(#glow)">
+    <polygon points="30,0 4,50 24,50 14,92 46,36 26,36 40,0" fill="url(#bolt)">
+      <animate attributeName="opacity" values="0;0;1;.5;1;1;0"
+               keyTimes="0;.4;.45;.55;.65;.92;1" dur="6s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
 
-  <text x="450" y="115"
-        font-family="monospace"
-        font-size="54"
-        font-weight="bold"
-        text-anchor="middle"
-        fill="url(#neon)"
-        filter="url(#glow)">HI, I'M YOUSSEF
-    <animate attributeName="opacity"
-             values="0;0;1;1"
-             keyTimes="0;.15;.16;1"
-             dur="5s"
-             repeatCount="indefinite"/>
-  </text>
+  <!-- Diamant -->
+  <g transform="translate(95,62)" filter="url(#glow)">
+    <polygon points="30,0 60,22 30,60 0,22" fill="#00F5FF" opacity=".9"/>
+    <polygon points="0,22 60,22 30,0" fill="#7DF9FF"/>
+    <polygon points="30,60 15,22 45,22" fill="#009FB0" opacity=".6"/>
+  </g>
 
-  <text x="450" y="155"
-        font-family="monospace"
-        font-size="15"
-        text-anchor="middle"
-        fill="#00F5FF">
+  <!-- Badge TOP 1 -->
+  <g transform="translate(770,18)">
+    <rect width="110" height="26" rx="13" fill="none" stroke="#FFC400" stroke-width="1.5"/>
+    <text x="55" y="18" font-family="monospace" font-size="13" font-weight="bold"
+          text-anchor="middle" fill="#FFC400">★ TOP 1 ★</text>
+  </g>
+
+  <text x="450" y="160" font-family="monospace" font-size="15"
+        text-anchor="middle" fill="#00F5FF">
     &gt; SYSTEM ONLINE_
+    <animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/>
   </text>
 </svg>
